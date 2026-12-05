@@ -1,6 +1,13 @@
 [
   {
     "agent": "kara",
+    "version": "0.4.0-beta.35",
+    "date": "2026-11-22",
+    "title": "The iPad keyboard comes up, and lists within lists",
+    "url": "./kara/updates.html#v0.4.0-beta.35"
+  },
+  {
+    "agent": "kara",
     "version": "0.4.0-beta.34",
     "date": "2026-11-20",
     "title": "A shorter menu, and Notes one tap from today",

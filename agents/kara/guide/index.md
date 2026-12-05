@@ -94,6 +94,8 @@ A note is yellow, on lines, in Patrick Hand until you change it.
 
 On the iPhone and iPad, a bar sits above the keyboard while you write: checklist, bullets, Title, underline, strike through, highlight, circle, Bold and Italic. On the Mac, select some text and the same bar appears above it; ⌘B, ⌘I and ⌘U work too. A tap anywhere on the paper brings up the keyboard.
 
+Lists can go three levels deep: a list, a sub-list and a sub-sub-list. Press **Tab** to move a bullet, numbered or checklist item in one level and **Shift+Tab** to move it out, or use **In one level** and **Out one level** in the format bar, which show while the cursor is on a list line. Each level has its own bullet: a dot, a circle, a small square. Return on an empty sub-item steps back one level.
+
 ## Writing with the Apple Pencil
 
 Open a note full page (the expand icon in its top row). Write with the Pencil anywhere in the text and Scribble turns it into type. To draw, tap the **Pencil** button: Apple's tool palette appears, the same as in Notes. Your palm does not draw. Tap the tick to stop drawing. The Mac shows drawings as pictures; you edit them on the iPhone or iPad.
