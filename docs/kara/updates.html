@@ -124,8 +124,69 @@ footer { margin-top:80px; padding-top:20px; border-top:1px solid var(--line);
   <span class="eyebrow">Kara · Release notes</span>
   <h1>What shipped</h1>
   <p class="lede">Deep Focus productivity. One place for today's priorities, agenda, inbox triage and weekly review, on Mac, iPhone and iPad, with a Telegram agent doing the legwork. Newest first.</p>
-  <div class="strip"><span class="badge acc">live</span><span class="badge">latest: v0.4.0-beta.35 · 22 November 2026</span><a class="badge" href="index.html" style="text-decoration:none">user guide →</a></div>
+  <div class="strip"><span class="badge acc">live</span><span class="badge">latest: v0.4.0-beta.40 · 6 December 2026</span><a class="badge" href="index.html" style="text-decoration:none">user guide →</a></div>
 </header>
+
+<section class="rel" id="v0.4.0-beta.40">
+  <div class="sec-num"><b>V0.4.0-BETA.40</b> · 6 DEC 2026</div>
+  <h2>Kara tells you when a connection goes quiet</h2>
+  <p class="sec-sub">In November a hidden macOS keychain prompt stopped every sync for two weeks, and the status dot stayed green the whole time. This release makes sure that can't happen silently again.</p>
+  
+  
+  <div class="notes"><div class="note"><b>The dot checks when things last worked.</b><span>If Akiflow, Notion, Todoist or Google Calendar hasn't synced for an hour while your Mac is awake, the dot turns red and says so, for example "Akiflow: not read since 09:05". Time your Mac spends asleep doesn't count, so closing the lid overnight won't set it off.</span></div>
+<div class="note"><b>A hidden keychain prompt now shows up.</b><span>When macOS is waiting for you to let Kara into the keychain, Kara says so within 10 seconds: "Look for a password prompt, it may be behind other windows." It retries on its own once you answer.</span></div>
+<div class="note"><b>A daily check on Telegram.</b><span>Every morning at 08:45 Kara checks that each sign-in still works and that your meetings sit on the right days. You only hear from it when something is wrong.</span></div></div>
+</section>
+
+<section class="rel" id="v0.4.0-beta.39">
+  <div class="sec-num"><b>V0.4.0-BETA.39</b> · 6 DEC 2026</div>
+  <h2>Your day shows your meetings, not the whole company's</h2>
+  <p class="sec-sub">A fix for the day page.</p>
+  
+  
+  <div class="notes"><div class="note"><b>Only your Fathom calls.</b><span>Fathom records everyone at the company, and Kara was putting colleagues' calls on your past days as if you had been there. Now a Fathom recording shows on your day only when you were invited or recorded it yourself.</span></div>
+<div class="note"><b>The day in short follows.</b><span>Decisions from colleagues' calls no longer show up in your day's summary.</span></div>
+<div class="note"><b>Nothing of yours goes missing.</b><span>Granola notes always stay, and so do older recordings that came without a guest list.</span></div></div>
+</section>
+
+<section class="rel" id="v0.4.0-beta.38">
+  <div class="sec-num"><b>V0.4.0-BETA.38</b> · 5 DEC 2026</div>
+  <h2>Google Calendar uses your working sign-in, not an old cancelled one</h2>
+  <p class="sec-sub">A fix for the day page's Google Calendar after beta.37.</p>
+  
+  <p>If Google Calendar showed that error, it reconnects by itself after this update.</p>
+  <div class="notes"><div class="note"><b>A working Google account always wins.</b><span>If an older Google sign-in from before beta.37 was cancelled by Google, Kara kept trying it and showed "Token has been expired or revoked", even after you connected again. Kara now uses your connected account and clears the old sign-in.</span></div>
+<div class="note"><b>Connecting Google Calendar cleans up.</b><span>A new connect removes the old sign-in, so it cannot come back.</span></div></div>
+</section>
+
+<section class="rel" id="v0.4.0-beta.37">
+  <div class="sec-num"><b>V0.4.0-BETA.37</b> · 5 DEC 2026</div>
+  <h2>Connect once, and every device is connected</h2>
+  <p class="sec-sub">Your connections to Akiflow, Notion, Todoist and Google now live with your Kara account instead of on one device.</p>
+  
+  <p>Update the Mac where your connections already work first, and make sure it is signed in to the Kara cloud: it hands its connections over. Then update the other devices.</p>
+  <div class="notes"><div class="note"><b>Sign in to the Kara cloud, and you're connected.</b><span>A Mac, iPad or iPhone signed in to the Kara cloud picks up your connections by itself, within a few minutes at most.</span></div>
+<div class="note"><b>Reconnect anywhere, fixed everywhere.</b><span>Reconnect a service on one device and the others follow.</span></div>
+<div class="note"><b>No more lost connections by lunch.</b><span>The Kara cloud renews your sign-ins itself, one at a time, so two devices can no longer knock each other out.</span></div>
+<div class="note"><b>One list of Google accounts.</b><span>The calendar and the calendar mirror use the same Google sign-ins.</span></div>
+<div class="note"><b>Settings say what the cloud holds.</b><span>Each service shows its account, when it was last renewed and where. Disconnect asks once, then every device lets go.</span></div>
+<div class="note"><b>An honest status dot.</b><span>The dot on Today and the line in the Kara menu now count your connections, and say "Notion: reconnect" when a service cancelled a sign-in, instead of "All good".</span></div>
+<div class="note"><b>Encrypted, and still works offline.</b><span>Your sign-ins are encrypted in your Kara cloud, and each device keeps its own copy for when you're offline.</span></div></div>
+</section>
+
+<section class="rel" id="v0.4.0-beta.36">
+  <div class="sec-num"><b>V0.4.0-BETA.36</b> · 5 DEC 2026</div>
+  <h2>Today shows your day, and the rest waits in a rail</h2>
+  <p class="sec-sub">The day page is calmer. It shows Today's 3 and your day, with the current block marked. The note, your tasks, the day so far, projects and what Kara filed for you now open from a rail on the side.</p>
+  
+  <p>The tasks "carried over" and "any time" moved into the Tasks panel, and the day in short and Projects into their own panels.</p>
+  <div class="notes"><div class="note"><b>The Now card.</b><span>The current block turns mint and shows how many minutes are left, with a progress bar, its tasks and Start 25 min.</span></div>
+<div class="note"><b>A rail with five panels.</b><span>Tasks, Note, So far, Projects and Incoming. Click one, or press ⌘1 to ⌘5, and it opens beside your day. Click it again to close it. The corner button takes it full screen, with your day kept in a strip on the left; Esc goes back. Each device remembers the last panel you used.</span></div>
+<div class="note"><b>Incoming is what Kara filed.</b><span>The tasks Kara put in your Akiflow inbox that are still there, in the last 24 hours or the last 7 days. Tick one off, plan it Today, or open the arrow to plan it into Tomorrow, ASAP (the next free half hour), or your next Admin, Payments or Focus block. <strong>Later</strong> hides it in Kara on every device and leaves it in Akiflow. <strong>×</strong> removes a wrong one, with Undo for 5 seconds. Only Incoming has a red badge.</span></div>
+<div class="note"><b>One status dot.</b><span>The cloud and relay warnings now live in one dot at the bottom of the rail: "All good", "Cloud off" or "Relay down". Click it for the details.</span></div>
+<div class="note"><b>Easier on the eye.</b><span>A warm flat background, soft pastel colours per kind, no glows, one system font.</span></div>
+<div class="note"><b>iPad, iPhone and iPhone Duo.</b><span>The iPad keeps the rail. On the iPhone and the folded Duo the rail becomes a bar at the bottom and panels slide up as a sheet. On touch, each Incoming row has a <strong>Plan ▾</strong> button; swipe right for done, left for Later or Remove.</span></div></div>
+</section>
 
 <section class="rel" id="v0.4.0-beta.35">
   <div class="sec-num"><b>V0.4.0-BETA.35</b> · 22 NOV 2026</div>
@@ -1159,7 +1220,7 @@ footer { margin-top:80px; padding-top:20px; border-top:1px solid var(--line);
 <div class="note"><span>A sync guard stops the Waiting-For list from being overwritten by stale snapshots.</span></div>
 <div class="note"><span>Google Calendar on desktop moved to a proper PKCE loopback OAuth flow, with event fetch and the merged Today agenda.</span></div></div>
 </section>
-<footer>Agent Hub · built 2026-12-05 · <a href="../index.html">all agents</a></footer>
+<footer>Agent Hub · built 2026-12-06 · <a href="../index.html">all agents</a></footer>
 </div>
 </body>
 </html>
