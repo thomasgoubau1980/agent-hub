@@ -124,8 +124,23 @@ footer { margin-top:80px; padding-top:20px; border-top:1px solid var(--line);
   <span class="eyebrow">Kara · Release notes</span>
   <h1>What shipped</h1>
   <p class="lede">Deep Focus productivity. One place for today's priorities, agenda, inbox triage and weekly review, on Mac, iPhone and iPad, with a Telegram agent doing the legwork. Newest first.</p>
-  <div class="strip"><span class="badge acc">live</span><span class="badge">latest: v0.4.0-beta.41 · 22 December 2026</span><a class="badge" href="index.html" style="text-decoration:none">user guide →</a></div>
+  <div class="strip"><span class="badge acc">live</span><span class="badge">latest: v0.4.0-beta.42 · 23 December 2026</span><a class="badge" href="index.html" style="text-decoration:none">user guide →</a></div>
 </header>
+
+<section class="rel" id="v0.4.0-beta.42">
+  <div class="sec-num"><b>V0.4.0-BETA.42</b> · 23 DEC 2026</div>
+  <h2>Signing in to Google again now shows straight away, and past days show their meetings</h2>
+  <p class="sec-sub">A Google sign-in could work while Kara still said it had lost access. This release fixes that, and brings back the meetings on other days.</p>
+  
+  <p><strong>Signing in again</strong></p>
+<p><strong>Meetings on other days</strong></p>
+<p>This release is for the Mac. The iPhone and iPad app gets it with the next TestFlight build.</p>
+  <div class="notes"><div class="note"><b>The warning goes when the sign-in works.</b><span>Kara checks your calendars right after you sign in, instead of at the next calendar copy.</span></div>
+<div class="note"><b>Your day page keeps its account.</b><span>Reconnecting an account no longer makes it the day page's account. Only "Use for the day page" does that.</span></div>
+<div class="note"><b>The right account opens.</b><span>Google opens on the account you are reconnecting. If you pick another one, Kara says so and changes nothing.</span></div>
+<div class="note"><b>Past days and tomorrow show their meetings again.</b><span>They were still looking for the old single Google sign-in, so they stayed empty without an error.</span></div>
+<div class="note"><b>Change the day page's account and past days follow.</b><span>They are read again from the account you picked.</span></div></div>
+</section>
 
 <section class="rel" id="v0.4.0-beta.41">
   <div class="sec-num"><b>V0.4.0-BETA.41</b> · 22 DEC 2026</div>
@@ -1240,7 +1255,7 @@ footer { margin-top:80px; padding-top:20px; border-top:1px solid var(--line);
 <div class="note"><span>A sync guard stops the Waiting-For list from being overwritten by stale snapshots.</span></div>
 <div class="note"><span>Google Calendar on desktop moved to a proper PKCE loopback OAuth flow, with event fetch and the merged Today agenda.</span></div></div>
 </section>
-<footer>Agent Hub · built 2026-12-22 · <a href="../index.html">all agents</a></footer>
+<footer>Agent Hub · built 2026-12-23 · <a href="../index.html">all agents</a></footer>
 </div>
 </body>
 </html>

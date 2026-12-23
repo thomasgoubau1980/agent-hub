@@ -1,6 +1,13 @@
 [
   {
     "agent": "kara",
+    "version": "0.4.0-beta.42",
+    "date": "2026-12-23",
+    "title": "Signing in to Google again now shows straight away, and past days show their meetings",
+    "url": "./kara/updates.html#v0.4.0-beta.42"
+  },
+  {
+    "agent": "kara",
     "version": "0.4.0-beta.41",
     "date": "2026-12-22",
     "title": "One Inbox for what Kara needs you to decide, and Google sign-ins that hold",
