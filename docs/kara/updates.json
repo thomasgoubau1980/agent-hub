@@ -1,6 +1,48 @@
 [
   {
     "agent": "kara",
+    "version": "0.4.0-beta.48",
+    "date": "2026-12-26",
+    "title": "Correct Kara three times and it learns",
+    "url": "./kara/updates.html#v0.4.0-beta.48"
+  },
+  {
+    "agent": "kara",
+    "version": "0.4.0-beta.47",
+    "date": "2026-12-26",
+    "title": "Your agents' decisions are now in the Kara Inbox",
+    "url": "./kara/updates.html#v0.4.0-beta.47"
+  },
+  {
+    "agent": "kara",
+    "version": "0.4.0-beta.46",
+    "date": "2026-12-24",
+    "title": "Your Inbox answers are kept, even when Akiflow is signed out",
+    "url": "./kara/updates.html#v0.4.0-beta.46"
+  },
+  {
+    "agent": "kara",
+    "version": "0.4.0-beta.45",
+    "date": "2026-12-24",
+    "title": "The Inbox is one list, with every answer in the row",
+    "url": "./kara/updates.html#v0.4.0-beta.45"
+  },
+  {
+    "agent": "kara",
+    "version": "0.4.0-beta.44",
+    "date": "2026-12-23",
+    "title": "The Inbox is back beside your day, with one line per person you are waiting on",
+    "url": "./kara/updates.html#v0.4.0-beta.44"
+  },
+  {
+    "agent": "kara",
+    "version": "0.4.0-beta.43",
+    "date": "2026-12-23",
+    "title": "Inbox is now Sort, with at most 10 tasks per check-in and a Done button",
+    "url": "./kara/updates.html#v0.4.0-beta.43"
+  },
+  {
+    "agent": "kara",
     "version": "0.4.0-beta.42",
     "date": "2026-12-23",
     "title": "Signing in to Google again now shows straight away, and past days show their meetings",

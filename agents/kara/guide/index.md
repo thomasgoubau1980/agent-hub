@@ -152,6 +152,22 @@ Under each of your notes:
 
 <!-- screenshot: Notes on the iPhone, list with search -->
 
+# Inbox
+
+**New** lists the actions from your mail and calls. For each one, say if it is a task for you:
+
+- **The green slot** puts it in your calendar. The arrow beside it shows other slots.
+- **Later** is for when no slot fits. It moves to the **Later** line on Today.
+- **Hand off** asks for a name and adds it to **Waiting for**.
+- **Drop** sends it to Someday. Nothing is deleted.
+- **Done** ticks it off.
+
+Green is what Kara suggests, and **OK to all** follows every suggestion. Changed your mind? Each answered line has **Undo**. On the Mac and the iPad, **Show calendar** puts your week beside the list.
+
+**Waiting for** lists what others owe you, one line per person.
+
+**Teaching Kara.** When you pick another kind of slot than Kara suggested, hand a task off or drop it, a one-line box asks why. It is optional, and what you type is saved on the task. Correct Kara the same way three times and the Inbox asks if it should become a rule. Tap **Teach Kara** and matching tasks follow it from then on, marked "you taught this". One correction never changes anything, unless you tick **Always**. Every rule is under **What Kara learned** in Settings, where you can remove it. A rule only says where tasks go. It never lets Kara send or delete anything.
+
 # Triage
 
 **Triage** is the one queue of what Kara suggests from your meetings, mail and Slack. Three choices for each: **Keep** sends it to your Akiflow Inbox, **Reference** files it, **Reject** drops it (with Undo). Kara never asks when; that is planning, and planning happens in Akiflow.
